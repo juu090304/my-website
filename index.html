@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NOCTURNA VALLEY</title>
+    
+    <!-- Bootstrap CSS & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="Project_CSS.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+
+    <!-- Collapsible Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand press-start-2p-regular" href="#">
+          NOCTURNA VALLEY
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#festivalNavbar" aria-controls="festivalNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse ubuntu-regular" id="festivalNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-semibold">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#highlights">Highlights</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#lineup">Lineup</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#features">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">FAQ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+          <a href="#tickets" class="btn-nocturna ubuntu-bold ms-lg-3 mt-2 mt-lg-0">GET TICKETS</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Carousel Section -->
+    <header id="highlights">
+      <div id="festivalCarousel" class="carousel slide" data-bs-ride="carousel">
+        
+        <!-- Bottom Slide Indicators -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#festivalCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#festivalCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#festivalCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <!-- Slides -->
+        <div class="carousel-inner">
+          
+          <!-- Slide 1 (Active) -->
+          <div class="carousel-item active">
+            <img src="PH/festival_photo.jpg" class="d-block w-100 hero-img" alt="Nocturna Valley Main Stage">
+            <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+              <h1 class="press-start-2p-regular text-white mb-3">NOCTURNA VALLEY 2027</h1>
+              <p class="lead ubuntu-regular">Three nights of electronic soundscapes under the stars.</p>
+              <div>
+                <a href="#tickets" class="btn-nocturna ubuntu-bold px-4 py-3 mt-2">GET TICKETS</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <img src="PH/lineup_photo_2.jpg" class="d-block w-100 hero-img" alt="Festival Crowd">
+            <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+              <h2 class="press-start-2p-regular text-white mb-3">LIVE HEADLINERS</h2>
+              <p class="lead ubuntu-regular">Experience unforgettable performances across four immersive stages.</p>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <img src="PH/festiva_photo_camp.jpg" class="d-block w-100 hero-img" alt="Night Lights">
+            <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+              <h2 class="press-start-2p-regular text-white mb-3">CAMP &amp; EXPLORE</h2>
+              <p class="lead ubuntu-regular">Art installations, local food, and late-night valley sessions.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Left & Right Arrows -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#festivalCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#festivalCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+
+      </div>
+    </header>
+
+    <!-- Live Festival Countdown Section -->
+    <section id="countdown" class="countdown-section py-5 text-white">
+      <div class="container text-center">
+        <p class="ubuntu-bold text-uppercase mb-2 countdown-subtitle">
+          GATES OPEN IN THE VALLEY
+        </p>
+        <h2 class="press-start-2p-regular text-white fs-4 mb-4">COUNTDOWN TO NOCTURNA 2027</h2>
+
+        <!-- Countdown Boxes -->
+        <div class="row g-3 justify-content-center my-3" style="max-width: 720px; margin: 0 auto;">
+          <div class="col-6 col-sm-3">
+            <div class="countdown-box p-3 p-md-4">
+              <div id="cd-days" class="press-start-2p-regular countdown-number">00</div>
+              <div class="ubuntu-bold text-uppercase small mt-2 countdown-label">Days</div>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-3">
+            <div class="countdown-box p-3 p-md-4">
+              <div id="cd-hours" class="press-start-2p-regular countdown-number">00</div>
+              <div class="ubuntu-bold text-uppercase small mt-2 countdown-label">Hours</div>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-3">
+            <div class="countdown-box p-3 p-md-4">
+              <div id="cd-minutes" class="press-start-2p-regular countdown-number">00</div>
+              <div class="ubuntu-bold text-uppercase small mt-2 countdown-label">Minutes</div>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-3">
+            <div class="countdown-box p-3 p-md-4">
+              <div id="cd-seconds" class="press-start-2p-regular countdown-number">00</div>
+              <div class="ubuntu-bold text-uppercase small mt-2 countdown-label">Seconds</div>
+            </div>
+          </div>
+        </div>
+
+        <p id="cd-message" class="ubuntu-medium mt-3 mb-0 text-light">
+          August 14–16, 2027 &bull; Pine Ridge Valley, Cluj
+        </p>
+      </div>
+    </section>
+
+    <!-- Ticket Passes Section -->
+    <section id="tickets" class="section-slate py-5">
+      <div class="container py-3">
+        <div class="text-center mb-5">
+          <h2 class="press-start-2p-regular text-white mb-3">FESTIVAL PASSES</h2>
+          <p class="lead ubuntu-regular text-muted-light">Lock in early-bird entry before the valley sells out.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+          <!-- Card 1: 3-Day Pass -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="ticket-card-wrapper h-100">
+              <div class="ticket-card text-center d-flex flex-column justify-content-between h-100 p-4 p-xl-5">
+                <h3 class="ticket-title ubuntu-bold mb-4">3-Day Pass</h3>
+                
+                <div class="my-3">
+                  <div class="ticket-price ubuntu-bold-italic">€ 189</div>
+                  <p class="ticket-fee ubuntu-medium mt-2 mb-0">+ handling fee € 12</p>
+                </div>
+
+                <div class="mt-4 pt-2">
+                  <button type="button" class="btn-ticket-buy ubuntu-bold" data-bs-toggle="modal" data-bs-target="#ticketModal" data-pass="3-Day Pass" data-price="€ 189">
+                    BUY NOW
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: 21&Under 3-Day Pass -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="ticket-card-wrapper h-100">
+              <div class="ticket-card text-center d-flex flex-column justify-content-between h-100 p-4 p-xl-5">
+                <h3 class="ticket-title ubuntu-bold mb-4">21&amp;Under 3-Day Pass</h3>
+                
+                <div class="my-3">
+                  <div class="ticket-price ubuntu-bold-italic">€ 149</div>
+                  <p class="ticket-fee ubuntu-medium mt-2 mb-0">+ handling fee € 9</p>
+                </div>
+
+                <div class="mt-4 pt-2">
+                  <button type="button" class="btn-ticket-buy ubuntu-bold" data-bs-toggle="modal" data-bs-target="#ticketModal" data-pass="21&Under 3-Day Pass" data-price="€ 149">
+                    BUY NOW
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: VIP 3-Day Pass -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="ticket-card-wrapper h-100">
+              <div class="ticket-card text-center d-flex flex-column justify-content-between h-100 p-4 p-xl-5">
+                <h3 class="ticket-title ubuntu-bold mb-4">VIP 3-Day Pass</h3>
+                
+                <div class="my-3">
+                  <div class="ticket-price ubuntu-bold-italic">€ 299</div>
+                  <p class="ticket-fee ubuntu-medium mt-2 mb-0">+ handling fee € 19</p>
+                </div>
+
+                <div class="mt-4 pt-2">
+                  <button type="button" class="btn-ticket-buy ubuntu-bold" data-bs-toggle="modal" data-bs-target="#ticketModal" data-pass="VIP 3-Day Pass" data-price="€ 299">
+                    BUY NOW
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom Action Button -->
+        <div class="text-center mt-5 pt-2">
+          <a href="#lineup" class="btn-check-all ubuntu-bold">EXPLORE LINEUP</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lineup Section -->
+    <section id="lineup" class="py-5 section-obsidian text-white">
+      <div class="container py-3">
+        <div class="text-center mb-5">
+          <h2 class="press-start-2p-regular text-white mb-3">2027 LINEUP</h2>
+          <p class="lead ubuntu-regular text-muted-light">Four stages. Three nights after dark.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Artist 1 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="artist-box h-100 d-flex flex-column">
+              <img src="PH/vex_ley.webp" class="w-100 artist-img" alt="Vexley" loading="lazy">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="artist-tag ubuntu-bold mb-2">FRIDAY OPENER</span>
+                <h3 class="h5 ubuntu-bold mb-2">VEXLEY</h3>
+                <p class="small ubuntu-regular text-muted-light mb-4">Alt-Hip-Hop &amp; Dark Electronic. Raw live vocals layered over analog basslines and industrial percussion.</p>
+                <a href="#tickets" class="btn-nocturna ubuntu-bold text-center mt-auto">FRIDAY PASS</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Artist 2 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="artist-box h-100 d-flex flex-column">
+              <img src="PH/nyx_vera2.webp" class="w-100 artist-img" alt="Nyx Vera" loading="lazy">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="artist-tag ubuntu-bold mb-2">FRIDAY HEADLINER</span>
+                <h3 class="h5 ubuntu-bold mb-2">NYX VERA</h3>
+                <p class="small ubuntu-regular text-muted-light mb-4">Dark Synth-Pop &amp; Alt-Rock. High-voltage stage presence and distorted midnight vocals built for the main stage.</p>
+                <a href="#tickets" class="btn-nocturna ubuntu-bold text-center mt-auto">FRIDAY PASS</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Artist 3 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="artist-box h-100 d-flex flex-column">
+              <img src="PH/echoes_of_ren.webp" class="w-100 artist-img" alt="Echoes of Ren" loading="lazy">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="artist-tag ubuntu-bold mb-2">SATURDAY HEADLINER</span>
+                <h3 class="h5 ubuntu-bold mb-2">ECHOES OF REN</h3>
+                <p class="small ubuntu-regular text-muted-light mb-4">Psychedelic Indie &amp; Post-Punk. Hypnotic guitar riffs and reverb-drenched melodies echoing through the valley.</p>
+                <a href="#tickets" class="btn-nocturna ubuntu-bold text-center mt-auto">SATURDAY PASS</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Artist 4 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="artist-box h-100 d-flex flex-column">
+              <img src="PH/solaris_trio.webp" class="w-100 artist-img" alt="Solaris Trio" loading="lazy">
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="artist-tag ubuntu-bold mb-2">SUNDAY CLOSING</span>
+                <h3 class="h5 ubuntu-bold mb-2">SOLARIS TRIO</h3>
+                <p class="small ubuntu-regular text-muted-light mb-4">Neo-Soul &amp; Future Funk. Three-part harmonies and groove-driven rhythms closing out the final night.</p>
+                <a href="#tickets" class="btn-nocturna ubuntu-bold text-center mt-auto">SUNDAY PASS</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="py-5 section-slate text-white">
+      <div class="container py-3">
+        <div class="text-center mb-5">
+          <h2 class="press-start-2p-regular text-white mb-3">VALLEY GALLERY</h2>
+          <p class="lead ubuntu-regular text-muted-light">Moments from past nights under the stars.</p>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-12 col-md-8">
+            <img src="PH/fest1.webp" class="w-100 gallery-img gallery-tall" alt="Main Stage Crowd" loading="lazy">
+          </div>
+          <div class="col-12 col-md-4">
+            <img src="PH/fc.webp" class="w-100 gallery-img gallery-tall" alt="Valley Camping" loading="lazy">
+          </div>
+          <div class="col-12 col-md-4">
+            <img src="PH/main.webp" class="w-100 gallery-img gallery-short" alt="Live Stage Lights" loading="lazy">
+          </div>
+          <div class="col-12 col-md-4">
+            <img src="PH/camp1.webp" class="w-100 gallery-img gallery-short" alt="Midnight Laser Show" loading="lazy">
+          </div>
+          <div class="col-12 col-md-4">
+            <img src="PH/solar.webp" class="w-100 gallery-img gallery-short" alt="Forest Art Installation" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features & Testimonials Section -->
+    <section id="features" class="py-5 section-obsidian text-white">
+      <div class="container py-3">
+        <div class="text-center mb-5">
+          <h2 class="press-start-2p-regular text-white mb-3">THE EXPERIENCE</h2>
+          <p class="lead ubuntu-regular text-muted-light">Everything waiting for you inside Nocturna Valley.</p>
+        </div>
+
+        <!-- 3 Key Features -->
+        <div class="row g-4 text-center mb-5">
+          <div class="col-12 col-md-4">
+            <div class="p-4 feature-box h-100">
+              <i class="bi bi-soundwave feature-icon mb-3 d-inline-block"></i>
+              <h3 class="h5 ubuntu-bold">360° VALLEY ACOUSTICS</h3>
+              <p class="small ubuntu-regular text-muted-light mb-0">Custom spatial sound arrays engineered specifically for natural forest amphitheaters.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="p-4 feature-box h-100">
+              <i class="bi bi-moon-stars feature-icon mb-3 d-inline-block"></i>
+              <h3 class="h5 ubuntu-bold">PINEWOOD CAMPING</h3>
+              <p class="small ubuntu-regular text-muted-light mb-0">Shaded tent zones, hot showers, and 24-hour chill lounges steps away from the main arena.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="p-4 feature-box h-100">
+              <i class="bi bi-cup-hot feature-icon mb-3 d-inline-block"></i>
+              <h3 class="h5 ubuntu-bold">NIGHT FOOD MARKET</h3>
+              <p class="small ubuntu-regular text-muted-light mb-0">Local street food vendors, craft coffee bars, and vegan kitchens open until sunrise.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 Attendee Testimonials -->
+        <div class="row g-4">
+          <div class="col-12 col-md-6">
+            <div class="testimonial-box p-4 h-100">
+              <p class="ubuntu-regular-italic mb-3">"Watching the sunrise over the pine ridge while the bass echoed across the valley was easily the best weekend of my summer."</p>
+              <span class="ubuntu-bold text-uppercase small text-accent">— Elena M., Past Pass Holder</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="testimonial-box p-4 h-100">
+              <p class="ubuntu-regular-italic mb-3">"Zero clutter, super easy camping setup, and an unmatched late-night sound system. Already locked in my 2027 pass."</p>
+              <span class="ubuntu-bold text-uppercase small text-accent">— Andrei T., Weekend Camper</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion Section (Optional Rubric Bonus) -->
+    <section id="faq" class="py-5 section-slate text-white">
+      <div class="container py-3" style="max-width: 820px;">
+        <div class="text-center mb-5">
+          <h2 class="press-start-2p-regular text-white mb-3">VALLEY FAQ</h2>
+          <p class="lead ubuntu-regular text-muted-light">Essential info before you pack your gear.</p>
+        </div>
+
+        <div class="accordion accordion-nocturna" id="festivalFaq">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button ubuntu-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
+                Is camping included with a 3-Day Pass?
+              </button>
+            </h3>
+            <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#festivalFaq">
+              <div class="accordion-body ubuntu-regular text-muted-light">
+                Yes! Every 3-Day Pass includes free tent access in the Pinewood Camping zone from Friday at 14:00 until Monday at 12:00.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed ubuntu-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
+                How do I get to Pine Ridge Valley from Cluj?
+              </button>
+            </h3>
+            <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#festivalFaq">
+              <div class="accordion-body ubuntu-regular text-muted-light">
+                Dedicated night shuttles depart every 30 minutes from central Cluj directly to the main festival gates throughout the entire weekend.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed ubuntu-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">
+                What is the minimum age to attend?
+              </button>
+            </h3>
+            <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#festivalFaq">
+              <div class="accordion-body ubuntu-regular text-muted-light">
+                Nocturna Valley is an 18+ event. Valid government-issued photo ID is required at wristband exchange, including for 21&amp;Under pass holders.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer with Contact Info & Social Icons -->
+    <footer id="contact" class="footer-nocturna py-5 text-white">
+      <div class="container">
+        <div class="row gy-4 align-items-center">
+          <div class="col-12 col-md-5 text-center text-md-start">
+            <div class="press-start-2p-regular mb-2">NOCTURNA VALLEY</div>
+            <p class="ubuntu-regular small mb-1 text-muted-light">August 14–16, 2027 &bull; Pine Ridge Valley, Cluj</p>
+            <p class="ubuntu-medium small mb-0 text-white">
+              <i class="bi bi-envelope-fill me-1 text-accent"></i> hello@nocturnavalley.com
+            </p>
+          </div>
+
+          <div class="col-12 col-md-4 text-center">
+            <div class="d-flex justify-content-center gap-3">
+              <a href="https://instagram.com" target="_blank" rel="noopener" class="social-box" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="https://tiktok.com" target="_blank" rel="noopener" class="social-box" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+              <a href="https://youtube.com" target="_blank" rel="noopener" class="social-box" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="https://spotify.com" target="_blank" rel="noopener" class="social-box" aria-label="Spotify"><i class="bi bi-spotify"></i></a>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-3 text-center text-md-end">
+            <a href="#highlights" class="btn-nocturna ubuntu-bold">BACK TO TOP &uarr;</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Ticket Reservation Modal -->
+    <div class="modal fade" id="ticketModal" tabindex="-1" aria-labelledby="ticketModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content modal-nocturna text-white">
+          <div class="modal-header border-bottom border-secondary">
+            <h3 class="modal-title press-start-2p-regular fs-6 text-white" id="ticketModalLabel">RESERVE PASS</h3>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body ubuntu-regular">
+            <p class="mb-3">Selected Tier: <strong id="modalPassName" class="text-accent">3-Day Pass</strong> (<span id="modalPassPrice">€ 189</span>)</p>
+            <form id="ticketForm">
+              <div class="mb-3">
+                <label for="buyerName" class="form-label small text-uppercase ubuntu-bold">Full Name</label>
+                <input type="text" class="form-control input-nocturna" id="buyerName" placeholder="Alex Popescu" required>
+              </div>
+              <div class="mb-3">
+                <label for="buyerEmail" class="form-label small text-uppercase ubuntu-bold">Email Address</label>
+                <input type="email" class="form-control input-nocturna" id="buyerEmail" placeholder="alex@example.com" required>
+              </div>
+              <div id="ticketSuccessMsg" class="alert alert-success rounded-0 d-none small mb-3">
+                Pass reserved! Check your inbox for your Nocturna Valley 2027 e-ticket link.
+              </div>
+              <button type="submit" class="btn-nocturna ubuntu-bold w-100 py-3">CONFIRM RESERVATION</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+    <!-- Countdown & Ticket Modal Script -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // 1. Live Countdown Timer (August 14, 2027 at 18:00:00)
+        const festivalDate = new Date(2027, 7, 14, 18, 0, 0).getTime();
+
+        const daysEl = document.getElementById("cd-days");
+        const hoursEl = document.getElementById("cd-hours");
+        const minutesEl = document.getElementById("cd-minutes");
+        const secondsEl = document.getElementById("cd-seconds");
+        const messageEl = document.getElementById("cd-message");
+
+        function updateCountdown() {
+          const now = Date.now();
+          const distance = festivalDate - now;
+
+          if (distance <= 0) {
+            daysEl.textContent = "00";
+            hoursEl.textContent = "00";
+            minutesEl.textContent = "00";
+            secondsEl.textContent = "00";
+            if (messageEl) {
+              messageEl.textContent = "THE GATES ARE OPEN! WELCOME TO NOCTURNA VALLEY.";
+            }
+            return;
+          }
+
+          const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+          const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+          const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+          const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+          daysEl.textContent = String(days).padStart(2, "0");
+          hoursEl.textContent = String(hours).padStart(2, "0");
+          minutesEl.textContent = String(minutes).padStart(2, "0");
+          secondsEl.textContent = String(seconds).padStart(2, "0");
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        // 2. Populate Ticket Modal with Clicked Pass Info
+        const ticketModal = document.getElementById("ticketModal");
+        const ticketForm = document.getElementById("ticketForm");
+        const successMsg = document.getElementById("ticketSuccessMsg");
+
+        if (ticketModal) {
+          ticketModal.addEventListener("show.bs.modal", function (event) {
+            const button = event.relatedTarget;
+            document.getElementById("modalPassName").textContent = button.getAttribute("data-pass");
+            document.getElementById("modalPassPrice").textContent = button.getAttribute("data-price");
+            successMsg.classList.add("d-none");
+            ticketForm.reset();
+          });
+        }
+
+        if (ticketForm) {
+          ticketForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+            successMsg.classList.remove("d-none");
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
